@@ -62,7 +62,7 @@ The agent is trained over numerous episodes, progressively improving its policy.
 1.  Clone the repository:
     ```bash
     git clone [https://github.com/darkwanderor/-Autonomous-Urban-Traffic-Control-via-DQN.gitt](https://github.com/darkwanderor/-Autonomous-Urban-Traffic-Control-via-DQN.git)
-    cd your-repo-name
+    cd Autonomous-Urban-Traffic-Control-via-DQN
     ```
 
 2.  Install Python dependencies:
